@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.3.5
+_src_path: gh:algorandfoundation/algokit-typescript-template
+author_email: souvickb30@gmail.com
+author_name: Souvick-bh
+contract_name: lending_protocol
+preset_name: starter
+project_name: preteur03-contracts
+
